@@ -156,3 +156,5 @@ uv run mypy .
 ## License
 
 [MIT License](LICENSE)
+
+For AI/LLM integration instructions, see [llms.txt](./llms.txt)
